@@ -7,8 +7,7 @@
 * [https://www.mediawiki.org/wiki/Special:MyLanguage/Localisation#Translation_resources Localise MediaWiki for your language]
 * [https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Combating_spam Learn how to combat spam on your wiki]
 * [https://www.mediawiki.org/wiki/Manual:Security#Upload_security Security]
-* [[metawikimedia:Help:Editing|Editing wiki]]
 * [[source code]]
 * [https://www.mediawiki.org/wiki/Developer_hub Developer Hub wiki]
-* https://www.mediawiki.org/wiki/Help:Contents
-* https://www.mediawiki.org/wiki/Extension:ConfirmEdit
+* [https://www.mediawiki.org/wiki/Help:Contents]
+* [https://www.mediawiki.org/wiki/Extension:ConfirmEdit]

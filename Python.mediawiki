@@ -19,13 +19,13 @@
 #[[Python code : konversi mp4 ke mp3]]
 
 ==Python Tools, Envs dll==
-# https://mybinder.org/
+# [https://mybinder.org/]
 # [https://pythontutor.com/ Visualisasi kode python]
-# https://plotly.com/python/plotly 
-# https://bokeh.org/
-# https://docs.bokeh.org/en/latest/docs/gallery.html
-# https://demo.bokeh.org/stocks
-# https://mode.com/blog/python-data-visualization-libraries/#missingno
-# https://hub.gke2.mybinder.org/user/bokeh-bokeh-notebooks-lpw8g2gl/notebooks/tutorial/00%20-%20Introduction%20and%20Setup.ipynb
+# [https://plotly.com/python/plotly ]
+# [https://bokeh.org/]
+# [https://docs.bokeh.org/en/latest/docs/gallery.html]
+# [https://demo.bokeh.org/stocks]
+# [https://mode.com/blog/python-data-visualization-libraries/#missingno]
+# [https://hub.gke2.mybinder.org/user/bokeh-bokeh-notebooks-lpw8g2gl/notebooks/tutorial/00%20-%20Introduction%20and%20Setup.ipynb]
 
 {{Link}}

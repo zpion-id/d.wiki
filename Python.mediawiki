@@ -1,0 +1,31 @@
+==Python==
+#[[Working With Files]]
+#[[Python : Conda]]
+#[[Python : pip]]
+#[[Python : Python standard library]]<ref>https://docs.python.org/3/library/</ref>
+#[[Python : Library]]
+#[[Python : list]]
+#[[Python : csv]]
+#[[Python : main]]
+#[[Python : Packaging Python Projects]]
+#[[Python : Structuring Your Project]]
+#[[Python : datetime]]
+
+==Python Keyword==
+#[[Python keyword : with | with]]
+#[[Python keyword : import | import]]
+
+==Python Code==
+#[[Python code : konversi mp4 ke mp3]]
+
+==Python Tools, Envs dll==
+# https://mybinder.org/
+# [https://pythontutor.com/ Visualisasi kode python]
+# https://plotly.com/python/plotly 
+# https://bokeh.org/
+# https://docs.bokeh.org/en/latest/docs/gallery.html
+# https://demo.bokeh.org/stocks
+# https://mode.com/blog/python-data-visualization-libraries/#missingno
+# https://hub.gke2.mybinder.org/user/bokeh-bokeh-notebooks-lpw8g2gl/notebooks/tutorial/00%20-%20Introduction%20and%20Setup.ipynb
+
+{{Link}}

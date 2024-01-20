@@ -20,9 +20,9 @@
 # Tool
 * https://sketch.io/sketchpad/
 * https://regex101.com/
-* [https://www.desmos.com/calculator?lang=id Kalkulator Grafik]
-* [https://dnschecker.org/ DNS Checker]
-* [https://www.rapidtables.com/convert/number/base-converter.html Base Number]
+* https://www.desmos.com/calculator?lang=id Kalkulator Grafik
+* https://dnschecker.org/ DNS Checker
+* https://www.rapidtables.com/convert/number/base-converter.html Base Number
 * https://forensicswiki.xyz
 * https://calculator.academy/
 * Download subtitle :
@@ -31,7 +31,7 @@
   *  https://www.downloadyoutubesubtitles.com/
 * https://astexplorer.net/
 * https://www.calculator.net/
-* [https://www.h-schmidt.net/FloatConverter/IEEE754.html Floating point converter]
+* https://www.h-schmidt.net/FloatConverter/IEEE754.html Floating point converter
 * https://baseconvert.com/ieee-754-floating-point
 * https://www.openprinting.org/printers
 
@@ -55,13 +55,13 @@
 * https://www.quetext.com/
 
 # Info Lainnya
-* [https://lms.onnocenter.or.id/wiki/index.php/Main_Page onnocenterwiki]
+* [onnocenterwiki](https://lms.onnocenter.or.id/wiki/index.php/Main_Page)
 * https://en.wikipedia.org/wiki/Directed_acyclic_graph#Applications
 * https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-* [https://www.krl.co.id/unduh-jadwal-krl-terbaru/ Jadwal kereta Api]
+* [Jadwal kereta Api](https://www.krl.co.id/unduh-jadwal-krl-terbaru/)
 * https://the-algorithms.com/
 * https://romisatriawahono.net
-* [https://www.tribunnewswiki.com/2022/01/07/nasi-samin Nasi samin]
+* [Nasi samin](https://www.tribunnewswiki.com/2022/01/07/nasi-samin)
 
 # Hardware
 * https://schematic-x.blogspot.com/

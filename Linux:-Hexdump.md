@@ -3,7 +3,7 @@ Ini adalah utilitas untuk inspeksi dan dapat digunakan untuk pemulihan data , re
 
 # Aplikasi Hex dum di Linux
 
-* hexdump
+## hexdump
 ```
 $ hexdump --help            
 
@@ -37,7 +37,7 @@ Arguments:
 For more details see hexdump(1).
                                                                                                                                           
 ```
-* hd
+## hd
 ```
 $ hd --help                 
 
@@ -71,7 +71,7 @@ Arguments:
 For more details see hexdump(1).
                                                                                                                                           
 ```
-* od
+## od
 ```
 $ od --help                                                          
 Usage: od [OPTION]... [FILE]...
@@ -153,7 +153,7 @@ Full documentation <https://www.gnu.org/software/coreutils/od>
 or available locally via: info '(coreutils) od invocation'
                                                                                                                                           
 ```
-* xxd
+## xxd
 ```
 $ xxd --help       
 Usage:
@@ -182,7 +182,7 @@ Options:
 
 ```
 
-* ghex
+## ghex
 GHex adalah aplikasi hex editor berbasis Gnome desktop (GUI)
 
 # Melihat hex dump drive

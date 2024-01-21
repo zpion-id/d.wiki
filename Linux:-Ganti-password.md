@@ -1,0 +1,3 @@
+```
+sudo passwd user_name
+```

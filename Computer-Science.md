@@ -1,5 +1,5 @@
-# Computer Science Concepts.[1]
-[1]:https://www.youtube.com/watch?v=-uleG_Vecis&t=539s
+# Computer Science Concepts.[\[1\]](https://www.youtube.com/watch?v=-uleG_Vecis&t=539s)
+
 * [[Turning Machine]]
 * [[CPU]]
 * [[Transistor]]

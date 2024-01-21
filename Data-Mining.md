@@ -38,7 +38,7 @@ Data Mining Roles (Larose,2005)
 * Bobot
 
 # Data Science Platform
-* [Orange](https://orangedatamining.com)
+* [[Orange]] https://orangedatamining.com
 * KNIME
 * Rapidminer
 * H2O.ai

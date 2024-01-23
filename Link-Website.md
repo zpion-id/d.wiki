@@ -58,7 +58,7 @@
 * [onnocenterwiki](https://lms.onnocenter.or.id/wiki/index.php/Main_Page)
 * https://en.wikipedia.org/wiki/Directed_acyclic_graph#Applications
 * https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-* [Jadwal kereta Api](https://www.krl.co.id/unduh-jadwal-krl-terbaru/)
+* [Jadwal kereta Api](https://commuterline.id/perjalanan-krl/jadwal-kereta)
 * https://the-algorithms.com/
 * https://romisatriawahono.net
 * [Nasi samin](https://www.tribunnewswiki.com/2022/01/07/nasi-samin)

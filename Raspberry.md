@@ -1,1 +1,1 @@
-[https://downloads.raspberrypi.org/ Downloads]
+https://downloads.raspberrypi.org/ Downloads

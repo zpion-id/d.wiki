@@ -34,6 +34,7 @@
 * https://www.h-schmidt.net/FloatConverter/IEEE754.html Floating point converter
 * https://baseconvert.com/ieee-754-floating-point
 * https://www.openprinting.org/printers
+* https://www.futuretools.io/
 
 # Tool Hacking
 

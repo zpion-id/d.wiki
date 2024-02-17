@@ -36,6 +36,13 @@
 * https://www.openprinting.org/printers
 * https://www.futuretools.io/
 
+# Diagram
+* https://asciiflow.com/
+* https://markmap.js.org/
+* https://diagrams.mingrammer.com/
+* https://mermaid.js.org/
+* 
+
 # Tool Hacking
 
 * https://haveibeenpwned.com/Passwords

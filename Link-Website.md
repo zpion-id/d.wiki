@@ -11,6 +11,7 @@
 * https://cheatography.com/
 * http://www.cheat-sheets.org/
 * https://pallavaggarwal.in/2022/07/17/important-lists-for-embedded-systems-engineers/amp/
+* https://wokwi.com/ Simulator Arduino Raspberry Pi Picco dan ESP32
 
 # Radio
 * https://www.sdrpp.org/
